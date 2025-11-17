@@ -1,0 +1,32 @@
+[meta]
+version = 1
+name = "Omarchy"
+description = "Follow your Omarchy system theme."
+variant = "dark"
+inherits = "vicinae-dark"
+icon = "/home/bypass/.local/share/omarchy/icon.png"
+
+[colors.core]
+background = "#16161A"
+foreground = "#DCDFE4"
+secondary_background = "#1b1b1f"
+border = "#212126"
+accent = "#FF9C6A"
+
+[colors.list.item.hover]
+background = "#202024"
+foreground = "#DCDFE4"
+
+[colors.list.item.selection]
+background = "#252529"
+foreground = "#DCDFE4"
+
+[colors.accents]
+blue = "#7AAAFF"
+green = "#75BD7D"
+magenta = "#FF7AF1"
+orange = "#FF9C6A"
+purple = "#ff94f4"
+red = "#F25C5C"
+yellow = "#ffad85"
+cyan = "#B87AFF"

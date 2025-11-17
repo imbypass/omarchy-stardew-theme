@@ -1,0 +1,29 @@
+[window]
+opacity = 0.9
+
+[colors]
+transparent_background_colors = true
+
+[colors.primary]
+background = "#16161A"
+foreground = "#DCDFE4"
+
+[colors.normal]
+black = "#16161A"
+red = "#F25C5C"
+green = "#75BD7D"
+yellow = "#FF9C6A"
+blue = "#7AAAFF"
+magenta = "#FF7AF1"
+cyan = "#B87AFF"
+white = "#9595AB"
+
+[colors.bright]
+black = "#212126"
+red = "#f47171"
+green = "#87c58e"
+yellow = "#ffad85"
+blue = "#94bbff"
+magenta = "#ff94f4"
+cyan = "#c694ff"
+white = "#E9ECF2"
